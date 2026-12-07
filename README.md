@@ -2,7 +2,7 @@
 
 A proactive desk assistant that helps server operators monitor data center conditions without needing to perform routine manual checks in the server room.
 
-The system generates simulated server room data using Python, stores it in Firebase, and uses a Raspberry Pi with an e-ink display and voice assistant to provide updates and alerts.
+The system generates simulated server room data using Python, stores it in Firebase, and uses a Raspberry Pi with an e-ink display and voice assistant to provide updates and alerts....
 
 ## Key Features
 
